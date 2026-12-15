@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kio-gdrive package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio-gdrive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2024-10-09 21:32+0000\n"
-"PO-Revision-Date: 2024-11-10 10:37+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -30,7 +31,7 @@ msgid ""
 "You can now manage the Google Drive files of your <emphasis strong='true'>"
 "%1</emphasis> account."
 msgstr ""
-"Varat pārvaldīt „Google diskā“ glabātās datnes no sava „<emphasis "
+"Tagad varat pārvaldīt „Google diskā“ glabātās datnes no sava „<emphasis "
 "strong='true'>%1</emphasis>“ konta."
 
 #: kaccounts/kaccountsplugin.cpp:44
