@@ -44,6 +44,7 @@
         "Description[ta]": "KIO gdrive-ஐ ஒருங்கிணை",
         "Description[tr]": "KIO GDrive ile Tümleştir",
         "Description[uk]": "Інтеграція із KIO gdrive",
+        "Description[uz]": "KIO gdriveʼni integratsiya qiliş",
         "Description[zh_CN]": "KIO GDrive 整合",
         "Description[zh_TW]": "整合 KIO gdrive",
         "EnabledByDefault": true,
@@ -93,6 +94,7 @@
         "Name[sv]": "KIO gdrive",
         "Name[tr]": "KIO gdrive",
         "Name[uk]": "KIO GDrive",
+        "Name[uz]": "KIO gdrive",
         "Name[zh_CN]": "KIO GDrive",
         "Name[zh_TW]": "KIO gdrive",
         "Version": "0.1"
