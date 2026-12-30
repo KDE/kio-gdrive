@@ -100,7 +100,7 @@
   <summary xml:lang="tr">KDE Plasma ve KDE uygulamaları ile Google Drive tümleştirmesi</summary>
   <summary xml:lang="ug">KDE Plasma ۋە KDE پىروگراممىسىنىڭ Google تور دىسكىسى بىلەن توپلاشتۇرۇلۇشى</summary>
   <summary xml:lang="uk">Інтеграція Диска Google із Плазмою KDE та програмами KDE</summary>
-  <summary xml:lang="uz">Google Driveʼning KDE Plasma va KDE ilovalari bilan integratsiyasi</summary>
+  <summary xml:lang="uz">Google Drivening KDE Plasma va KDE ilovalari bilan integratsiyasi</summary>
   <summary xml:lang="zh-CN">KDE Plasma 和 KDE 应用的 Google 云端硬盘整合</summary>
   <summary xml:lang="zh-TW">適用於 KDE Plasma 和 KDE 應用程式的 Google Drive 整合</summary>
   <description>
@@ -195,7 +195,7 @@
       <caption xml:lang="sv">Dolphin som visar KIO GDrive nere till höger, och Falkon som bläddrat till Google Drive uppe till vänster.</caption>
       <caption xml:lang="tr">Dolphin KIO GDrive’ı sağ altta gösterirken ve Falkon Google Drive’a sol üstte göz atarken.</caption>
       <caption xml:lang="uk">Dolphin із відкритим KIO GDrive внизу праворуч і Falkon з відкритою сторінкою Google Диск вгорі ліворуч.</caption>
-      <caption xml:lang="uz">Pastki öngda KIO GDriveʼni körsatayotgan Dolphin va yuqori çapda Google Driveʼni körsatayotgan Falkon.</caption>
+      <caption xml:lang="uz">Pastki öngda KIO GDriveni körsatayotgan Dolphin va yuqori çapda Google Driveni körsatayotgan Falkon.</caption>
       <caption xml:lang="zh-CN">位于右下方的 Dolphin 正在显示 KIO GDrive，位于左上方的 Falkon 正在浏览 Google Drive 网页版。</caption>
       <caption xml:lang="zh-TW">Dolphin 在右下方顯示 KIO GDrive，以及 Falkon 在左上方正在瀏覽 Google 雲端硬碟。</caption>
       <image type="source" width="1664" height="936">https://cdn.kde.org/screenshots/kio-gdrive/kio-gdrive.png</image>
